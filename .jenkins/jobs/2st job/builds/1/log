@@ -1,0 +1,7 @@
+Started by user [8mha:////4JNhqyHNLZIRJdb80G2fi/XQ47AfbwEz61/6/b2tZX0MAAAAlB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAymEgYO/dLi1CL97GwAuQONg70AAAA=[0mkk
+Running as SYSTEM
+Building in workspace /root/.jenkins/workspace/2st job
+[2st job] $ /bin/sh -xe /mnt/server/apache-tomcat-10.1.52/temp/jenkins11299592510334832852.sh
++ cd /
++ mkdir non
+Finished: SUCCESS
